@@ -1,0 +1,25 @@
+VACTIVES WEBSITE — QUICK START
+
+1) EASIEST PREVIEW (NO INSTALLATION)
+   • Extract the ZIP file.
+   • Open the VActives_Website folder.
+   • Double-click index.html.
+   • The website opens in Chrome, Edge, Firefox, or Safari.
+
+   Note: In this preview mode, the forms demonstrate validation and design,
+   but they cannot securely send or store submissions.
+
+2) RUN THE COMPLETE LOCAL WEBSITE WITH WORKING FORMS
+   Windows:
+   • Double-click run-site.bat
+
+   macOS / Linux:
+   • Open Terminal in this folder and run: ./run-site.sh
+
+   Then open: http://localhost:3000
+
+3) BEFORE PUBLIC LAUNCH
+   Replace the staging logo placeholder and placeholder contact links,
+   scheduling link, verified testimonials, referral terms, and approved legal text.
+
+For full deployment and configuration instructions, open README.md.

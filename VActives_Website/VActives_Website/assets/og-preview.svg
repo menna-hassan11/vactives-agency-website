@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F7F6F2"/>
+  <circle cx="1050" cy="80" r="280" fill="#198E99" opacity=".12"/>
+  <circle cx="80" cy="610" r="250" fill="#B39E81" opacity=".2"/>
+  <rect x="84" y="78" width="104" height="104" rx="30" fill="#0D614A"/>
+  <path d="M109 111h18l10 31 11-31h18l-22 47h-15l-20-47Z" fill="#F7F6F2"/>
+  <circle cx="169" cy="108" r="9" fill="#198E99"/>
+  <text x="214" y="150" fill="#17352D" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700">VActives</text>
+  <text x="84" y="305" fill="#17352D" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700">Build a reliable remote team</text>
+  <text x="84" y="381" fill="#0D614A" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700">without the hiring guesswork.</text>
+  <text x="84" y="470" fill="#587068" font-family="Arial, Helvetica, sans-serif" font-size="30">Virtual recruitment for startups, real estate, B2B, and property management.</text>
+  <rect x="84" y="520" width="250" height="58" rx="29" fill="#0D614A"/>
+  <text x="139" y="558" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Start Hiring</text>
+</svg>

@@ -1,0 +1,10 @@
+<!-- STAGING PLACEHOLDER ONLY. Replace with the approved VActives transparent SVG before launch. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 86" role="img" aria-labelledby="title desc">
+  <title id="title">VActives</title>
+  <desc id="desc">Temporary VActives text mark for staging preview.</desc>
+  <rect x="2" y="7" width="70" height="70" rx="22" fill="#0D614A"/>
+  <path d="M19 25h13l8 22 8-22h13L45 64H34L19 25Z" fill="#F7F6F2"/>
+  <circle cx="60" cy="25" r="6" fill="#198E99"/>
+  <text x="90" y="53" fill="#17352D" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.4">VActives</text>
+  <text x="92" y="72" fill="#587068" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.1">VIRTUAL RECRUITMENT</text>
+</svg>
